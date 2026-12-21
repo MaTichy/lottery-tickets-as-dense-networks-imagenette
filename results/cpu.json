@@ -1,0 +1,51 @@
+{
+  "cpu": "Intel(R) Xeon(R) Gold 5315Y CPU @ 3.20GHz",
+  "torch": "2.1.1+cu121",
+  "threads": 4,
+  "engine": "x86",
+  "checkpoint_sha256": "125872db5d819872f211b35afcc37460fc95a7754f22c76c9b9548acd20c111f",
+  "parameters": 28046826,
+  "int8_linear": 50,
+  "state_bytes": [
+    112230034,
+    29114166
+  ],
+  "rss_kib": [
+    524520,
+    533296
+  ],
+  "timing": {
+    "1": {
+      "median_ms": [
+        25.9029,
+        16.842
+      ],
+      "p90_ms": [
+        29.026,
+        19.2956
+      ]
+    },
+    "8": {
+      "median_ms": [
+        122.9932,
+        97.1247
+      ],
+      "p90_ms": [
+        131.2644,
+        105.0322
+      ]
+    }
+  },
+  "validation": {
+    "total": 3925,
+    "correct": [
+      3073,
+      3070
+    ],
+    "changes": 66,
+    "cross_entropy": [
+      0.82948216,
+      0.82830688
+    ]
+  }
+}

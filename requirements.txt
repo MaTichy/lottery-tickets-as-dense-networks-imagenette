@@ -1,0 +1,4 @@
+torch>=2.2,<3
+numpy>=1.24
+# PyTorch 2.2 on Intel macOS uses the NumPy 1.x ABI.
+numpy<2; platform_system == 'Darwin' and platform_machine == 'x86_64' and python_version < '3.13'
