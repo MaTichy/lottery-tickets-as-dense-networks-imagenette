@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="316" viewBox="0 0 1000 316" role="img" aria-labelledby="t d" font-family="Inter, -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
-<style>.c0{fill:#5f7d66}.c1{fill:#f7e3d9;stroke:#c0643f;stroke-width:1px;stroke-dasharray:2 2}.c2{stroke:#ebe7e0}.c3{stroke:#5f7d66;stroke-width:1.2px}.c4{fill:#6d675e}.c5{fill:#9a948a}.c6{font-size:12px;fill:#77726a}.c7{font-family:'SF Mono', Menlo, Consolas, monospace;font-size:11px;fill:#77726a;text-anchor:middle}.c8{font-size:11px;fill:#77726a;text-anchor:middle}.c9{stroke:#ece9e4}.c10{font-size:14px;font-weight:600;fill:#2b2925}.c11{fill:#77726a;font-weight:500}.c12{font-size:14px;fill:#2b2925;text-anchor:middle}.c13{fill:#f7e3d9;stroke:#c0643f;stroke-width:1.2px;stroke-dasharray:2 2}</style>
+<style>.c0{fill:#1f4e79}.c1{fill:#fbe3e4;stroke:#c8323c;stroke-width:1px;stroke-dasharray:2 2}.c2{stroke:#e8ebef}.c3{stroke:#1f4e79;stroke-width:1.2px}.c4{fill:#4f7fb0}.c5{fill:#9aa3ae}.c6{font-size:12px;fill:#6b7280}.c7{font-family:'SF Mono', Menlo, Consolas, monospace;font-size:11px;fill:#6b7280;text-anchor:middle}.c8{font-size:11px;fill:#6b7280;text-anchor:middle}.c9{stroke:#eceef1}.c10{font-size:14px;font-weight:600;fill:#1f2937}.c11{fill:#6b7280;font-weight:500}.c12{font-size:14px;fill:#1f2937;text-anchor:middle}.c13{fill:#fbe3e4;stroke:#c8323c;stroke-width:1.2px;stroke-dasharray:2 2}</style>
 <title id="t">Paired selection and dense packing</title>
 <desc id="d">Four panels. (a) A feed-forward unit keeps or loses its input row and output column together. (b) Within each head, query and key share one mask, value and output share another. (c) The masked network restores its initial weights. (d) Removed groups disappear when the network is packed dense.</desc>
-<rect x="0.5" y="0.5" width="999" height="315" rx="12" fill="#ffffff" stroke="#e2ded7"/>
+<rect x="0.5" y="0.5" width="999" height="315" rx="12" fill="#ffffff" stroke="#e3e6ea"/>
 <line x1="256" y1="28" x2="256" y2="262" class="c9"/>
 <line x1="500" y1="28" x2="500" y2="262" class="c9"/>
 <line x1="744" y1="28" x2="744" y2="262" class="c9"/>
@@ -109,10 +109,10 @@
 <rect x="440" y="148" width="12" height="12" rx="2" class="c4"/>
 <rect x="426" y="162" width="12" height="12" rx="2" class="c4"/>
 <rect x="440" y="162" width="12" height="12" rx="2" class="c4"/>
-<path d="M304 82v-5h64v5" fill="none" stroke="#5f7d66" stroke-width="1.5"/>
-<path d="M388 82v-5h64v5" fill="none" stroke="#6d675e" stroke-width="1.5"/>
-<text x="336" y="196" font-size="11" fill="#5f7d66" text-anchor="middle">one mask</text>
-<text x="420" y="196" font-size="11" fill="#6d675e" text-anchor="middle">another mask</text>
+<path d="M304 82v-5h64v5" fill="none" stroke="#1f4e79" stroke-width="1.5"/>
+<path d="M388 82v-5h64v5" fill="none" stroke="#4f7fb0" stroke-width="1.5"/>
+<text x="336" y="196" font-size="11" fill="#1f4e79" text-anchor="middle">one mask</text>
+<text x="420" y="196" font-size="11" fill="#4f7fb0" text-anchor="middle">another mask</text>
 <text x="378" y="254" class="c8">each pair is pruned with one shared mask</text>
 <line x1="556" y1="112" x2="622" y2="112" class="c2"/>
 <line x1="622" y1="112" x2="688" y2="112" class="c2"/>
@@ -207,5 +207,5 @@
 <text x="866" y="222" class="c8">scale keeps 1/√d of the full head</text>
 <text x="866" y="254" class="c8">removed units are gone, not zeroed</text>
 <line x1="24" y1="276" x2="976" y2="276" class="c9"/>
-<text x="24" y="298" class="c6"><tspan font-weight="600" fill="#2b2925">Figure 2.</tspan> Which weights are pruned together, and how the network is packed. Terracotta marks pruned groups.</text>
+<text x="24" y="298" class="c6"><tspan font-weight="600" fill="#1f2937">Figure 2.</tspan> Which weights are pruned together, and how the network is packed. Red marks pruned groups.</text>
 </svg>
